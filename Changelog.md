@@ -1,6 +1,6 @@
 ### 27.09.2015
 Manuel
-* Generic image still not able to successfully end tests.
+* Generic image still not able to successfully end tests
 * Hosts are added correctly to /etc/hosts
 * XML-templates are properly edited
 
