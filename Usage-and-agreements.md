@@ -1,6 +1,7 @@
 ### Usage:
 Pulling the image
 * docker pull carnuel/hadoop-cluster
+
 Running the image
 * docker run -it --net="host" carnuel/hadoop-cluster "/etc/bootstrap.sh" -bash -slave|-master -config $(<cluster.cnf)
 
