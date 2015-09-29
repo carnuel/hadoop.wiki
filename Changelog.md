@@ -6,6 +6,7 @@ Manuel
 Manuel
 * Changing /etc/hosts entry for 127.0.1.1 to actual ip
 * Added a property to yarn-site.xml fpr pm-vm-ratio
+
 ### 27.09.2015
 Manuel
 * Generic image still not able to successfully end tests
