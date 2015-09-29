@@ -1,3 +1,11 @@
+### 29.09.2015
+Manuel
+* Removed `-master|-slave` arguments, master and slave specified in cluster.cnf
+
+### 28.09.2015
+Manuel
+* Changing /etc/hosts entry for 127.0.1.1 to actual ip
+* Added a property to yarn-site.xml fpr pm-vm-ratio
 ### 27.09.2015
 Manuel
 * Generic image still not able to successfully end tests
