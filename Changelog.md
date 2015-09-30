@@ -1,4 +1,23 @@
 ### 30.09.2015
+Carlo
+* Pushed Branch Pipework. Pipework helps to connect containers with choosable static IPs
+* Dockerhub carnuel/hadoop-pipework
+* mainly changes to the bootstrap.sh to incorparate command -pipework
+
+Example:
+
+1. start Container with:
+
+'sudo docker run --name="server" --hostname="server" -d carnuel/hadoop-pipework "/etc/bootstrap.sh" -pipework 136.199.51.105 hold'
+
+2. Change IP of Container with:
+
+'sudo pipework eth0 server 136.199.51.105/24@136.199.51.105'
+
+3. Enter Container and finish initialization with:
+
+'sudo docker exec -it server "/etc/bootstrap.sh" -pipework 136.199.51.105 start'
+
 Manuel
 * Use `-v <path to directory>:/mnt` option to provide a host directory with resources inside the container
 * `/etc/bootstrap.sh` needs the file `cluster.cnf` in `/mnt/cluster.cnf`
