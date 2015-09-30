@@ -1,3 +1,8 @@
+### 30.09.2015
+Manuel
+* Use `-v <path to directory>:/mnt` option to provide a host directory with resources inside the container
+* `/etc/bootstrap.sh` needs the file `cluster.cnf` in `/mnt/cluster.cnf`
+
 ### 29.09.2015
 Manuel
 * Removed `-master|-slave` arguments, master and slave specified in cluster.cnf
