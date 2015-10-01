@@ -1,3 +1,10 @@
+### 01.10.2015
+Carlo
+* Branch Pipework: bootstrap.sh now deletes the old etc/hosts
+* Branch Pipework: all slaves are now added to the etc/hosts of all slaves
+* Tests from alexj and randomwrite now work for (Master+Slave) and (Master+Slave) + (Slave) Setup 
+* () indicates containers running on the same host
+
 ### 30.09.2015
 Carlo
 * Pushed Branch Pipework. Pipework helps to connect containers with choosable static IPs
