@@ -1,3 +1,17 @@
+### 28.10.2015
+Carlo
+Changes to Config for multiple slaves per Host:
+* 2 slaves per host:
+  yarn.nodemanager.resource.memory-mb 4096 -> 2048
+* 3 slaves per host:
+  yarn.nodemanager.resource.memory-mb 2048 -> 1024
+* 4 slaves per host: (not yet working)
+  yarn.nodemanager.resource.memory-mb 1024 -> 768    (max allocated physical memory per note)
+  yarn.app.mapreduce.am.resource.mb 1024 -> 768      (max needed phys mem per am.Job)
+  mapreduce.map.memory.mb 1024 -> 768                (max needed phys mem per map.Job)
+  mapreduce.reduce.memory.mb 1024 -> 768             (max needed phys mem per reduce.Job)
+  maybe java opts need to be set to less then 768    (phys mem allocated for java heap)
+
 ### 01.10.2015
 Carlo
 * Branch Pipework: bootstrap.sh now deletes the old etc/hosts
